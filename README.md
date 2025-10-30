@@ -92,3 +92,4 @@ mysql -u root -p -e "DROP DATABASE bank; CREATE DATABASE bank;"
 mysql -u root -p bank < db/schema.sql
 ```# Simple-Banking-System
 # Simple-Banking-System
+# Simple-Bankiing-System
